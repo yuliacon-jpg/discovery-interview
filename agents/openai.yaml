@@ -1,0 +1,4 @@
+interface:
+  display_name: "Discovery Interview"
+  short_description: "Turn vague ideas into implementation-ready specs"
+  default_prompt: "Use $discovery-interview to interview me and produce a complete project specification."
